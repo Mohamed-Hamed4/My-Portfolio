@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ABOUT_TEXT } from "../constants";
-import aboutimg from "/about.jpg";
+import aboutimg from "/pxfuel2.jpeg";
 
 export default function About() {
   const fadeInUp = {
@@ -24,8 +24,8 @@ export default function About() {
           className="w-full lg:w-1/2 lg:p-8"
           variants={fadeInUp}
         >
-          <div className="flex items-center justify-center">
-            <img className="rounded-2xl" src={aboutimg} alt="About Me" />
+          <div className="flex items-center justify-center ">
+            <img className="rounded-2xl w-[500px] h-[500px] shadow-md shadow-black/40 ring-1 ring-white/10" src={aboutimg} alt="About Me" />
           </div>
         </motion.div>
         <motion.div
