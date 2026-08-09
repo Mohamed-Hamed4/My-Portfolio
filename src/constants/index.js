@@ -17,44 +17,61 @@ What I love most about development is bringing ideas to life and creating things
 export const PROJECTS = [
   {
     title: "E-Commerce Website",
-    url : "https://threadsmith.netlify.app/",
+    url: "https://threadsmith-two.vercel.app/",
     image: project1,
     description:
       "A Fully Functional Full-Stack E-Commerce With a clean, user-friendly design. Protected Authentication, Admin Dashboard to add, remove and edit products, with Featured Categories and recommended products.",
-    technologies: ["HTML", "TailwindCSS", "React","ExpressJS", "MongoDb", "Redis", "Cloudinary", "Auth"],
+    technologies: [
+      "HTML",
+      "TailwindCSS",
+      "React",
+      "ExpressJS",
+      "MongoDb",
+      "Redis",
+      "Cloudinary",
+      "Auth",
+    ],
   },
   {
     title: "AI Plagiarism Detection (Hackathon Finalist)",
-    url : "https://plagiarism-guard-2.netlify.app/",
+    url: "https://plagiarism-guard-ruddy.vercel.app/",
     image: project2,
     description:
       "Plagiarism Guard is an AI Detection technology that allows users to know Essays Readability, AI Generated, Sources Attribution and citations. Made specifically for Professers and Students for Academic Use.",
     technologies: ["Python", "Flask API", "HTML", "TailwindCSS", "React"],
   },
   {
-    title: "Task Notes App",
-    url : "https://zennotesapp.netlify.app/",
-    image: project3,
-    description:
-      "An Amazing Full-Stack Notes App that helps you organize and write down your ideas and tasks. With a clean, user-friendly design, it keeps everything you need in one place.",
-    technologies: ["HTML", "TailwindCSS", "React","NodeJs","ExpressJS", "MongoDb", "Auth"],
-  },
-  {
     title: "Weather App",
-    url : "https://weather-app-react-tailwindcss.netlify.app/",
+    url: "https://forecast-weather-app-ecru.vercel.app/",
     image: project4,
     description:
       "Beuatiful weather app that provides real-time weather updates and 24-Hour forecasts. It features a search bar to quickly find weather details for any city or country in the world.",
     technologies: ["HTML", "TailwindCss", "React", "Weather API"],
   },
   {
+    title: "Task Notes App",
+    url: "https://zen-notes-one.vercel.app/",
+    image: project3,
+    description:
+      "An Amazing Full-Stack Notes App that helps you organize and write down your ideas and tasks. With a clean, user-friendly design, it keeps everything you need in one place.",
+    technologies: [
+      "HTML",
+      "TailwindCSS",
+      "React",
+      "NodeJs",
+      "ExpressJS",
+      "MongoDb",
+      "Auth",
+    ],
+  },
+  {
     title: "Portfolio Website",
-    url : "https://mohamed-hamed-portfolio.netlify.app/",
+    url: "https://mohamed-hameds-portfolio.vercel.app/",
     image: project5,
     description:
       "A personal portfolio website showcasing my projects, frameworks I learned, skills, and my contact information.",
     technologies: ["HTML", "CSS", "React", "Tailwind Css", "Framer Motion"],
-  }
+  },
 ];
 
 export const CONTACT = {
