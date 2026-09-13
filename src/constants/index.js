@@ -91,5 +91,5 @@ export const PROJECTS = [
 
 export const CONTACT = {
   phoneNo: "+20 1276 549 536 ",
-  email: "icedraft59@gmail.com",
+  email: "mohamed.hamed.js@gmail.com",
 };

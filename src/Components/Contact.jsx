@@ -7,7 +7,7 @@ export default function Contact() {
       <h2 className="my-8 text-center text-4xl">Get in Touch</h2>
       <div className="text-center tracking-tighter">
         <p className="my-4 ">{CONTACT.phoneNo}</p>
-        <a href="" className="border-b ">
+        <a href={"mailto:" + CONTACT.email} className="border-b ">
           {CONTACT.email}
         </a>
         <div className="flex justify-center items-center my-6 text-5xl gap-6">
