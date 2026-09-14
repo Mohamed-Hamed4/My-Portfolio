@@ -3,8 +3,11 @@ import { CONTACT } from "../constants";
 
 export default function Contact() {
   return (
-    <div className="border-b border-sky-200 pb-10">
-      <h2 className="my-8 text-center text-4xl">Get in Touch</h2>
+    <div className="border-b border-sky-200 px-6 pb-20 lg:px-12">
+      <h2 className="section-heading">
+        <span className="section-heading-mark" aria-hidden="true">04</span>
+        Get in Touch
+      </h2>
       <div className="text-center tracking-tighter">
         <p className="my-4 ">{CONTACT.phoneNo}</p>
         <a href={"mailto:" + CONTACT.email} className="border-b border-sky-500 text-sky-700">

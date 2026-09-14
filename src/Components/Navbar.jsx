@@ -17,7 +17,12 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="relative z-10 flex items-center justify-between border-b border-sky-200/80 bg-[#f8fcff] lg:mb-12 shadow-lg shadow-sky-200/80">
+    <motion.nav
+      className="relative z-10 flex items-center justify-between border-b border-sky-200/80 bg-[#f8fcff] px-6 shadow-lg shadow-sky-200/80 lg:mb-12 md:px-16"
+      initial={{ opacity: 0, y: -24 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8, ease: "easeOut" }}
+    >
       <div className="flex flex-shrink-0">
         {/* motion.div is for animation */}
         <motion.h1
@@ -50,6 +55,6 @@ export default function Navbar() {
           <FaFacebook />
         </a>
       </div>
-    </nav>
+    </motion.nav>
   );
 }
