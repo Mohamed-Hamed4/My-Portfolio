@@ -14,7 +14,7 @@ export default function Hero() {
   };
 
   return (
-    <motion.div className="border-b border-neutral-900 pb-4 lg:mb-35">
+    <motion.div className="border-b border-sky-200 pb-4 lg:mb-35">
       <div className="flex flex-wrap">
         <motion.div
           className="w-full lg:w-1/2"
@@ -24,13 +24,13 @@ export default function Hero() {
           viewport={{ once: true }}
         >
           <div className="flex flex-col items-center lg:items-start">
-            <h1 className="pb-16 text-6xl font-thin tracking-tight lg:mt-16 lg:text-8xl">
+            <h1 className="pb-16 text-6xl font-semibold tracking-tight text-slate-950 lg:mt-16 lg:text-8xl">
               Mohamed Hamed
             </h1>
-            <span className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-4xl tracking-tight text-transparent">
+            <span className="bg-gradient-to-r from-sky-500 via-blue-600 to-cyan-500 bg-clip-text text-4xl font-medium tracking-tight text-transparent">
               Junior Full Stack Developer
             </span>
-            <p className="my-2 max-w-xl py-6 font-light tracking-tight">
+            <p className="my-2 max-w-xl py-6 font-light leading-8 tracking-tight text-slate-600">
               {HERO_CONTENT}
             </p>
           </div>
@@ -43,13 +43,13 @@ export default function Hero() {
           viewport={{ once: true }}
         >
           <div className="flex justify-center relative z-10">
-            <div className="relative w-[500px] h-[500px] rounded-xl overflow-hidden shadow-md shadow-black/40 ring-1 ring-white/10">
+            <div className="relative h-[500px] w-[500px] overflow-hidden rounded-xl shadow-xl shadow-sky-900/10 ring-1 ring-sky-200">
               <img 
                 src={profilePic} 
                 alt="Profile Picture" 
-                className="w-full h-full object-fill"
+                className="h-full w-full object-cover"
               />
-              <div className="absolute inset-0 rounded-xl bg-gradient-to-t from-black/35 via-black/10 to-transparent"></div>
+              <div className="absolute inset-0 rounded-xl bg-gradient-to-t from-sky-950/20 via-transparent to-white/10"></div>
             </div>
           </div>
         </motion.div>

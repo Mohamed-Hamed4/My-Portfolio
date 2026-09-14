@@ -1,19 +1,34 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 :root {
   font-family: "Inter", sans-serif;
+  color: #18324b;
+  background: #f4f9fd;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
 }
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@keyframes glow {
-  0% {
-    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff;
-  }
-  50% {
-    text-shadow: 0 0 20px #ff00ff, 0 0 30px #ff00ff, 0 0 40px #ff00ff;
-  }
-  100% {
-    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #ff00ff;
-  }
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(186, 230, 253, 0.55), transparent 28rem),
+    linear-gradient(135deg, #f8fcff 0%, #edf6fc 100%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+#particles-js {
+  pointer-events: none;
+  opacity: 0.65;
+  z-index: 0 !important;
+}
+
+.navbar-logo {
+  filter: brightness(0) saturate(100%);
 }

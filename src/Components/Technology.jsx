@@ -32,7 +32,7 @@ export default function Technology() {
   };
 
   return (
-    <div className="border-b border-neutral-800 lg:pb-20">
+    <div className="border-b border-sky-200 lg:pb-20">
       <h2 className="my-20 text-center text-4xl">Technologies</h2>
       <motion.div
         variants={containerVariants}
@@ -44,7 +44,7 @@ export default function Technology() {
           custom={0}
           variants={waveVariants}
           animate="animate"
-          className="rounded-2xl border-4 border-neutral-800 p-4"
+          className="rounded-2xl border border-sky-200 bg-white/70 p-4 shadow-sm shadow-sky-900/5"
         >
           <RiHtml5Fill className="text-7xl text-orange-600" />
         </motion.div>
@@ -52,7 +52,7 @@ export default function Technology() {
           custom={1}
           variants={waveVariants}
           animate="animate"
-          className="rounded-2xl border-4 border-neutral-800 p-4"
+          className="rounded-2xl border border-sky-200 bg-white/70 p-4 shadow-sm shadow-sky-900/5"
         >
           <RiTailwindCssFill className="text-7xl text-cyan-600" />
         </motion.div>
@@ -60,7 +60,7 @@ export default function Technology() {
           custom={2}
           variants={waveVariants}
           animate="animate"
-          className="rounded-2xl border-4 border-neutral-800 p-4"
+          className="rounded-2xl border border-sky-200 bg-white/70 p-4 shadow-sm shadow-sky-900/5"
         >
           <RiJavascriptFill className="text-7xl text-yellow-500" />
         </motion.div>
@@ -68,7 +68,7 @@ export default function Technology() {
           custom={3}
           variants={waveVariants}
           animate="animate"
-          className="rounded-2xl border-4 border-neutral-800 p-4"
+          className="rounded-2xl border border-sky-200 bg-white/70 p-4 shadow-sm shadow-sky-900/5"
         >
           <RiReactjsLine className="text-7xl text-cyan-400" />
         </motion.div>
@@ -76,7 +76,7 @@ export default function Technology() {
           custom={4}
           variants={waveVariants}
           animate="animate"
-          className="rounded-2xl border-4 border-neutral-800 p-4"
+          className="rounded-2xl border border-sky-200 bg-white/70 p-4 shadow-sm shadow-sky-900/5"
         >
           <RiNodejsFill className="text-7xl text-green-700" />
         </motion.div>
@@ -84,7 +84,7 @@ export default function Technology() {
           custom={5}
           variants={waveVariants}
           animate="animate"
-          className="rounded-2xl border-4 border-neutral-800 p-4"
+          className="rounded-2xl border border-sky-200 bg-white/70 p-4 shadow-sm shadow-sky-900/5"
         >
           <SiMongodb className="text-7xl text-green-700" />
         </motion.div>

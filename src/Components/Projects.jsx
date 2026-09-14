@@ -9,7 +9,7 @@ export default function Projects() {
 
   return (
     <motion.div
-      className="border-b border-neutral-900 pb-4"
+      className="border-b border-sky-200 pb-4"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
@@ -32,7 +32,7 @@ export default function Projects() {
                   className="mb-6 rounded"
                   whileHover={{
                     scale: 1.1,
-                    boxShadow: "0px 0px 20px rgba(72, 61, 139, 0.8)",
+                    boxShadow: "0px 0px 20px rgba(14, 165, 233, 0.28)",
                   }}
                   transition={{ type: "spring", stiffness: 100 }}
                 />
@@ -41,22 +41,22 @@ export default function Projects() {
             <div className="w-full max-w-xl lg:w-3/4">
               <a href={project.url} target="_blank" rel="noopener noreferrer">
                 <motion.h6
-                  className="mb-2 font-semibold"
+                  className="mb-2 font-semibold text-slate-900"
                   whileHover={{
                     scale: 1.1,
-                    color: "#8A2BE2", // Changes to a vibrant color on hover
-                    textShadow: "0px 0px 10px rgba(138, 43, 226, 0.8)", // Adds a glowing effect
+                    color: "#0284c7",
+                    textShadow: "0px 0px 10px rgba(14, 165, 233, 0.35)",
                   }}
                   transition={{ type: "spring", stiffness: 100 }}
                 >
                   {project.title}
                 </motion.h6>
               </a>
-              <p className="mb-4 text-neutral-400">{project.description}</p>
+              <p className="mb-4 text-slate-600">{project.description}</p>
               {project.technologies.map((tech, index) => (
                 <span
                   key={index}
-                  className="mr-2 rounded bg-neutral-900 px-2 py-1 text-sm font-medium text-purple-700"
+                  className="mr-2 rounded bg-sky-100 px-2 py-1 text-sm font-medium text-sky-700"
                 >
                   {tech}
                 </span>
