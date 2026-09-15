@@ -2,8 +2,8 @@ import project1 from "/projects/ecommerce.png";
 import project2 from "/projects/plagiarism.png";
 import project3 from "/projects/NotesApp1.png";
 import project4 from "/projects/WeatherApp.png";
-import project5 from "/projects/Portfolio.png";
-import project6 from "/projects/nova3.png";
+import project5 from "/projects/Portfolio1.png";
+import project6 from "/projects/nova1.png";
 
 export const HERO_CONTENT = `I am a passionate junior full stack developer with a strong focus on building dynamic and responsive web applications. My expertise lies in front-end technologies like React and TailwindCSS, alongside back-end technologies like Node.js, Express.js, and MongoDB. I am dedicated to crafting user-friendly solutions that combine functionality with modern design to deliver exceptional user experiences.`;
 
