@@ -1,6 +1,6 @@
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
-import { FaFacebook } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
 import { motion } from "framer-motion";
 import logo from "/logo1.png";
 
@@ -49,10 +49,13 @@ export default function Navbar() {
           <FaGithub />
         </a>
         <a
-          href="https://www.facebook.com/"
-          className="rounded-full bg-blue-500 text-4xl text-white transition-transform duration-500 ease-in-out hover:rotate-[360deg] hover:scale-110 hover:drop-shadow-[0_0_10px_rgb(59,130,246)]"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://wa.me/201276549536"
+          aria-label="WhatsApp"
+          className="inline-flex items-center justify-center rounded-full bg-emerald-500 p-2 text-2xl text-white transition-transform duration-500 ease-in-out hover:rotate-[360deg] hover:scale-110 hover:drop-shadow-[0_0_10px_rgb(16,185,129)]"
         >
-          <FaFacebook />
+          <FaWhatsapp />
         </a>
       </div>
     </motion.nav>
