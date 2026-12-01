@@ -43,7 +43,7 @@ export default function Navbar() {
         </a>
         <a
           target="_blank"
-          href="https://github.com/Passive-coder0"
+          href="https://github.com/Mohamed-Hamed4"
           className="rounded-full bg-slate-800 p-1 text-3xl text-white transition-transform duration-500 ease-in-out hover:rotate-[360deg] hover:scale-110 hover:drop-shadow-[0_0_10px_rgb(71,85,105)]"
         >
           <FaGithub />
